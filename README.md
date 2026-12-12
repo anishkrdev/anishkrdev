@@ -106,15 +106,16 @@
 
 ---
 
-## 📈 Contribution Graph
+## 📈 GitHub Contribution Graph
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=anishkrdev&theme=tokyo-night&hide_border=true"
-    alt="GitHub contribution graph"
-  />
+  <a href="https://github.com/anishkrdev">
+    <img
+      src="https://img.shields.io/badge/View%20GitHub%20Contributions-Open%20Profile-0e75b6?style=for-the-badge&logo=github"
+      alt="View GitHub contributions"
+    />
+  </a>
 </p>
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
