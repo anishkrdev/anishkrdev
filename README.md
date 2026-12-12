@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Anish Kumar</h1>
 
 <h3 align="center">CSE Student | Aspiring Java Full Stack Developer | Learning DSA, Spring Boot & AI</h3>
@@ -80,16 +79,21 @@
 
 ---
 
+## 📂 All Public Repositories
+
+<p align="center">
+  <a href="https://github.com/anishkrdev?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Public%20Repositories-GitHub-blue?style=for-the-badge&logo=github" alt="View all public repositories" />
+  </a>
+</p>
+
+---
+
 ## 📊 GitHub Analytics
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=anishkrdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishkrdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repositories-View%20on%20GitHub-blue?style=for-the-badge&logo=github" alt="Repositories" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fanishkrdev&query=%24.public_repos&label=Public%20Repos&color=blue&style=for-the-badge" alt="Public repository count" />
 </p>
 
 ---
@@ -121,4 +125,3 @@
 <p align="center">
   <b>Building skills, one commit at a time 🚀</b>
 </p>
-
