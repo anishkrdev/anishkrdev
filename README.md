@@ -13,7 +13,7 @@
 - 🎓 Computer Science Engineering student
 - 💻 Aspiring Java Full Stack Developer
 - 🌱 Currently learning **Java, DSA, Spring Boot and AI**
-- 🔭 Working on **[NEXORA(Full Stack Real Worrld Project)](https://github.com/anishkrdev/NEXORA)**
+- 🔭 Working on **[NEXORA(Full Stack Real World Project)](https://github.com/anishkrdev/NEXORA)**
 - 💡 Interested in Backend Development, Software Engineering and Problem Solving
 - 📫 Reach me at **anishkumar.devx@gmail.com**
 
