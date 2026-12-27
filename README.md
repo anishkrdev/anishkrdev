@@ -21,6 +21,8 @@
 
 ## 🤝 Connect With Me
 
+## 🤝 Connect With Me
+
 <p align="center">
   <a href="https://linkedin.com/in/anish-kumar-542390409">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
@@ -30,6 +32,9 @@
   </a>
   <a href="https://www.hackerrank.com/profile/anishkumardevx">
     <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank" alt="HackerRank" />
+  </a>
+  <a href="https://www.geeksforgeeks.org/profile/anishkumplf6">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
   </a>
 </p>
 
