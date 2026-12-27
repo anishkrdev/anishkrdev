@@ -23,6 +23,8 @@
 
 ## 🤝 Connect With Me
 
+## 🤝 Connect With Me
+
 <p align="center">
   <a href="https://linkedin.com/in/anish-kumar-542390409">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
@@ -30,14 +32,19 @@
   <a href="https://leetcode.com/u/anishkumardevx/">
     <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   </a>
+  <a href="https://www.codechef.com/users/anishke_28">
+    <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
   <a href="https://www.hackerrank.com/profile/anishkumardevx">
     <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank" alt="HackerRank" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/anishkumplf6">
     <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
   </a>
+  
 </p>
 
+---
 ---
 
 ## 🛠️ Languages and Tools
